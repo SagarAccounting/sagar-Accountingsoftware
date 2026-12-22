@@ -1,0 +1,17 @@
+{
+  "name": "Sagar Accounting Software",
+  "short_name": "Accounting",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "IMG-20261222-WA0199.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
